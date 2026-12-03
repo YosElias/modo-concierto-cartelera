@@ -7,7 +7,9 @@ Actualiza setlists.json todos los días (lo corre GitHub Actions).
    Los que vienen de Ticketmaster llevan "fuente": "ticketmaster" y se
    vuelven a descargar en cada corrida (así desaparecen los cancelados).
    Los que se agregaron a mano nunca se borran, salvo cuando ya pasaron.
-3. Si algo cambió, pone la fecha de hoy en "actualizado".
+3. Si hay clave de YouTube (secreto YOUTUBE_KEY), busca un clip en vivo de
+   cada artista nuevo y lo guarda en "videos" (la app lo muestra 15 s en bucle).
+4. Si algo cambió, pone la fecha de hoy en "actualizado".
 
 Solo usa la biblioteca estándar de Python.
 """
@@ -22,6 +24,8 @@ from datetime import datetime, timedelta, timezone
 
 ARCHIVO = os.environ.get("CARTELERA", "setlists.json")
 CLAVE = os.environ.get("TICKETMASTER_KEY", "").strip()
+CLAVE_YT = os.environ.get("YOUTUBE_KEY", "").strip()
+MAX_BUSQUEDAS_YT = 40  # cada búsqueda gasta 100 de las 10,000 unidades diarias gratis
 MX = timezone(timedelta(hours=-6))  # hora del centro de México
 HOY = datetime.now(MX).date()
 
@@ -138,6 +142,43 @@ def es_el_mismo(a, b):
             or na in nb or nb in na)
 
 
+def buscar_clip(artista):
+    """Primer video en vivo del artista que se pueda incrustar en apps."""
+    q = urllib.parse.urlencode({
+        "part": "snippet", "type": "video", "videoEmbeddable": "true", "maxResults": 5,
+        "q": f"{artista} live", "key": CLAVE_YT, "relevanceLanguage": "es", "safeSearch": "strict",
+    })
+    with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/search?" + q, timeout=30) as r:
+        items = json.load(r).get("items", [])
+    nombre = normal(artista)
+    for it in items:  # de preferencia uno cuyo título traiga el nombre del artista
+        if nombre in normal(it["snippet"].get("title", "")):
+            return it["id"]["videoId"]
+    return items[0]["id"]["videoId"] if items else None
+
+
+def llenar_videos(datos):
+    videos = datos.setdefault("videos", {})
+    ya = {normal(k) for k in videos}
+    faltan = []
+    for e in datos["proximos"]:
+        for a in e.get("artistas", [])[:2]:
+            if a and normal(a) not in ya and a not in faltan:
+                faltan.append(a)
+    nuevos = 0
+    for a in faltan[:MAX_BUSQUEDAS_YT]:
+        try:
+            vid = buscar_clip(a)
+        except Exception as err:
+            print(f"YouTube falló: {err}", file=sys.stderr)
+            break
+        if vid:
+            videos[a] = {"id": vid, "inicio": 45}  # se salta la intro del video
+            nuevos += 1
+        time.sleep(0.2)
+    return nuevos
+
+
 def main():
     with open(ARCHIVO, encoding="utf-8") as f:
         datos = json.load(f)
@@ -179,7 +220,16 @@ def main():
 
     proximos.sort(key=lambda e: (e["fecha"], e["nombre"]))
     datos["proximos"] = proximos
-    if json.dumps(proximos, ensure_ascii=False, sort_keys=True) != antes:
+
+    # 3) Clips de YouTube para los artistas nuevos
+    clips = 0
+    videos_antes = json.dumps(datos.get("videos", {}), sort_keys=True)
+    if CLAVE_YT:
+        clips = llenar_videos(datos)
+        print(f"Clips de YouTube nuevos: {clips}")
+
+    if (json.dumps(proximos, ensure_ascii=False, sort_keys=True) != antes
+            or json.dumps(datos.get("videos", {}), sort_keys=True) != videos_antes):
         datos["actualizado"] = hoy
         with open(ARCHIVO, "w", encoding="utf-8") as f:
             json.dump(datos, f, ensure_ascii=False, indent=1)
