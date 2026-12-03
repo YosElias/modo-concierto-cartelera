@@ -18,10 +18,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Quitar pasados y traer nuevos de Ticketmaster
+      - name: Quitar pasados, traer nuevos de Ticketmaster y clips de YouTube
         run: python scripts/actualizar_cartelera.py
         env:
           TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+          YOUTUBE_KEY: ${{ secrets.YOUTUBE_KEY }}
 
       - name: Guardar cambios
         run: |
