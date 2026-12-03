@@ -1306,5 +1306,163 @@
    "genero": "Pop rock",
    "direccion": "Av. Constituyentes s/n esq. Sierra Zimapán, Villas del Sol, Santiago de Querétaro, Qro."
   }
- ]
+ ],
+ "videos": {
+  "Bruno Mars": {
+   "id": "aFbueod4reQ",
+   "inicio": 45
+  },
+  "Humbe": {
+   "id": "1mSmATFv1JI",
+   "inicio": 45
+  },
+  "Nacho Vegas": {
+   "id": "xCF9aA1M8m4",
+   "inicio": 45
+  },
+  "Caifanes": {
+   "id": "VvnV42-jzOA",
+   "inicio": 45
+  },
+  "Knotfest": {
+   "id": "HuKgFAAqtW8",
+   "inicio": 45
+  },
+  "Snoop Dogg": {
+   "id": "vRpPzewOu_o",
+   "inicio": 45
+  },
+  "Moby": {
+   "id": "xSqL-_RSyJw",
+   "inicio": 45
+  },
+  "Jesse & Joy": {
+   "id": "Pcjfcw90Ap4",
+   "inicio": 45
+  },
+  "Morat": {
+   "id": "_xVgACUGpEg",
+   "inicio": 45
+  },
+  "Tarja": {
+   "id": "SR9WhDRoqgs",
+   "inicio": 45
+  },
+  "Gorillaz": {
+   "id": "WIjcU9CZgbM",
+   "inicio": 45
+  },
+  "Los Bukis": {
+   "id": "xs5r9pLj3rI",
+   "inicio": 45
+  },
+  "Motel": {
+   "id": "8maYPH6e0ow",
+   "inicio": 45
+  },
+  "Silvana Estrada": {
+   "id": "zUUYgJJaJ98",
+   "inicio": 45
+  },
+  "Ricardo Arjona": {
+   "id": "_O5TyDQ5OXk",
+   "inicio": 45
+  },
+  "Camila": {
+   "id": "_x2jxJgEZ40",
+   "inicio": 45
+  },
+  "Maná": {
+   "id": "6sIuaiftJyM",
+   "inicio": 45
+  },
+  "Siddhartha": {
+   "id": "fIabVCEAlng",
+   "inicio": 45
+  },
+  "Banda MS": {
+   "id": "Tc8N9Umtvxc",
+   "inicio": 45
+  },
+  "División Minúscula": {
+   "id": "IAdoGUDCg2g",
+   "inicio": 45
+  },
+  "Panteón Rococó": {
+   "id": "AvSxPx25oLc",
+   "inicio": 45
+  },
+  "Hayley Williams": {
+   "id": "V3KHmH64tnE",
+   "inicio": 45
+  },
+  "Junior H": {
+   "id": "DtUz4CsQmrQ",
+   "inicio": 45
+  },
+  "Apocalyptica": {
+   "id": "FRKXeDGIwYI",
+   "inicio": 45
+  },
+  "Fangoria": {
+   "id": "FfqLHopttuM",
+   "inicio": 45
+  },
+  "Avatar": {
+   "id": "uW0_JP_4-7k",
+   "inicio": 45
+  },
+  "Fuerza Regida": {
+   "id": "gAVG6JJbCdA",
+   "inicio": 45
+  },
+  "sombr": {
+   "id": "2od_3mFVJjE",
+   "inicio": 45
+  },
+  "Carlos Sadness": {
+   "id": "0BmTycmjIq8",
+   "inicio": 45
+  },
+  "The Warning": {
+   "id": "mV0SHcP0eQQ",
+   "inicio": 45
+  },
+  "Martin Garrix": {
+   "id": "sqxFW3RXGdo",
+   "inicio": 45
+  },
+  "Fatboy Slim": {
+   "id": "fQqusBEnwM4",
+   "inicio": 45
+  },
+  "Midnight Generation": {
+   "id": "Ko2IxE-mY50",
+   "inicio": 45
+  },
+  "U2": {
+   "id": "Qr_J7caxYHY",
+   "inicio": 45
+  },
+  "Motionless in White": {
+   "id": "BLI-OqfxEE4",
+   "inicio": 45
+  },
+  "Ana Gabriel": {
+   "id": "BBxnW6Y18VA",
+   "inicio": 45
+  },
+  "NSQK": {
+   "id": "h0VDwJRZoY8",
+   "inicio": 45
+  },
+  "Tame Impala": {
+   "id": "d33C8IE7WnQ",
+   "inicio": 45
+  },
+  "Interpol": {
+   "id": "5E-yIjq2U-8",
+   "inicio": 45
+  }
+ }
 }
