@@ -493,20 +493,6 @@
  "actualizado": "2026-12-03",
  "proximos": [
   {
-   "nombre": "Nacho Vegas",
-   "tipo": "Concierto",
-   "artistas": [
-    "Nacho Vegas"
-   ],
-   "fecha": "2026-12-03",
-   "ciudad": "Querétaro",
-   "lugar": "Foro Arpa",
-   "genero": "Cantautor / Indie",
-   "boletera": "Arema",
-   "boletos": "https://arema.mx",
-   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
-  },
-  {
    "nombre": "Bruno Mars – The Romantic Tour",
    "tipo": "Concierto",
    "artistas": [
@@ -538,6 +524,20 @@
    "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
   },
   {
+   "nombre": "Nacho Vegas",
+   "tipo": "Concierto",
+   "artistas": [
+    "Nacho Vegas"
+   ],
+   "fecha": "2026-12-03",
+   "ciudad": "Querétaro",
+   "lugar": "Foro Arpa",
+   "genero": "Cantautor / Indie",
+   "boletera": "Arema",
+   "boletos": "https://arema.mx",
+   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
+  },
+  {
    "nombre": "Caifanes",
    "tipo": "Concierto",
    "artistas": [
@@ -551,6 +551,17 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=Caifanes",
    "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Knotfest México 2026",
+   "tipo": "Festival",
+   "artistas": [
+    "Knotfest"
+   ],
+   "fecha": "2026-12-05",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio Fray Nano",
+   "genero": "Metal"
   },
   {
    "nombre": "Simi Fest 2026",
@@ -569,15 +580,18 @@
    "lon": -99.0925
   },
   {
-   "nombre": "Knotfest México 2026",
-   "tipo": "Festival",
+   "nombre": "Jesse & Joy",
+   "tipo": "Concierto",
    "artistas": [
-    "Knotfest"
+    "Jesse & Joy"
    ],
-   "fecha": "2026-12-05",
+   "fecha": "2026-12-06",
    "ciudad": "Ciudad de México",
-   "lugar": "Estadio Fray Nano",
-   "genero": "Metal"
+   "lugar": "Auditorio Nacional",
+   "genero": "Pop latino",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Jesse%20%26%20Joy",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
   },
   {
    "nombre": "Morat – Ya Es Mañana Tour",
@@ -592,20 +606,6 @@
    "direccion": "Carretera a México km 1.9, Cumbres de Conín, 76243 Querétaro, Qro.",
    "lat": 20.58639,
    "lon": -100.32806
-  },
-  {
-   "nombre": "Jesse & Joy",
-   "tipo": "Concierto",
-   "artistas": [
-    "Jesse & Joy"
-   ],
-   "fecha": "2026-12-06",
-   "ciudad": "Ciudad de México",
-   "lugar": "Auditorio Nacional",
-   "genero": "Pop latino",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Jesse%20%26%20Joy",
-   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
   },
   {
    "nombre": "Tarja",
@@ -703,16 +703,18 @@
    "direccion": "Av. de las Torres s/n, Col. Cimatario, 76090 Santiago de Querétaro, Qro."
   },
   {
-   "nombre": "Siddhartha",
+   "nombre": "Camila – Adiós World Tour",
    "tipo": "Concierto",
    "artistas": [
-    "Siddhartha"
+    "Camila"
    ],
    "fecha": "2026-12-16",
-   "ciudad": "Querétaro",
-   "lugar": "Auditorio Josefa Ortiz de Domínguez",
-   "genero": "Rock / Pop alternativo",
-   "direccion": "Av. Constituyentes s/n esq. Sierra Zimapán, Villas del Sol, Santiago de Querétaro, Qro."
+   "ciudad": "Ciudad de México",
+   "lugar": "Arena CDMX",
+   "genero": "Pop / Balada",
+   "boletera": "Superboletos",
+   "boletos": "https://www.superboletos.com",
+   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
   },
   {
    "nombre": "Maná",
@@ -730,18 +732,16 @@
    "fechaFin": "2026-12-17"
   },
   {
-   "nombre": "Camila – Adiós World Tour",
+   "nombre": "Siddhartha",
    "tipo": "Concierto",
    "artistas": [
-    "Camila"
+    "Siddhartha"
    ],
    "fecha": "2026-12-16",
-   "ciudad": "Ciudad de México",
-   "lugar": "Arena CDMX",
-   "genero": "Pop / Balada",
-   "boletera": "Superboletos",
-   "boletos": "https://www.superboletos.com",
-   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
+   "ciudad": "Querétaro",
+   "lugar": "Auditorio Josefa Ortiz de Domínguez",
+   "genero": "Rock / Pop alternativo",
+   "direccion": "Av. Constituyentes s/n esq. Sierra Zimapán, Villas del Sol, Santiago de Querétaro, Qro."
   },
   {
    "nombre": "Banda MS – Somos MS Tour 2026",
@@ -895,6 +895,18 @@
    "direccion": "Dakota 95, Nápoles, Benito Juárez, 03810 CDMX"
   },
   {
+   "nombre": "Carlos Sadness",
+   "tipo": "Concierto",
+   "artistas": [
+    "Carlos Sadness"
+   ],
+   "fecha": "2027-02-05",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Indie pop",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
    "nombre": "The Warning",
    "tipo": "Concierto",
    "artistas": [
@@ -908,18 +920,6 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=The%20Warning",
    "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Carlos Sadness",
-   "tipo": "Concierto",
-   "artistas": [
-    "Carlos Sadness"
-   ],
-   "fecha": "2027-02-05",
-   "ciudad": "Ciudad de México",
-   "lugar": "Auditorio Nacional",
-   "genero": "Indie pop",
-   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
   },
   {
    "nombre": "EDC México 2027",
@@ -1080,20 +1080,6 @@
    "lon": -100.32806
   },
   {
-   "nombre": "Kanye West",
-   "tipo": "Concierto",
-   "artistas": [
-    "Kanye West"
-   ],
-   "fecha": "2027-03-19",
-   "ciudad": "Ciudad de México",
-   "lugar": "Estadio Banorte",
-   "genero": "Hip hop",
-   "boletera": "eticket",
-   "boletos": "https://www.eticket.mx",
-   "direccion": "Calz. de Tlalpan 3465, Santa Úrsula Coapa, Coyoacán, 04650 CDMX"
-  },
-  {
    "nombre": "Jungle",
    "tipo": "Concierto",
    "artistas": [
@@ -1106,6 +1092,20 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=Jungle",
    "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Kanye West",
+   "tipo": "Concierto",
+   "artistas": [
+    "Kanye West"
+   ],
+   "fecha": "2027-03-19",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio Banorte",
+   "genero": "Hip hop",
+   "boletera": "eticket",
+   "boletos": "https://www.eticket.mx",
+   "direccion": "Calz. de Tlalpan 3465, Santa Úrsula Coapa, Coyoacán, 04650 CDMX"
   },
   {
    "nombre": "Lione Rhapsody",
