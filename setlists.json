@@ -1,4 +1,1313 @@
 {
+ "artistas": [
+  {
+   "nombre": "Foster The People",
+   "genero": "Indie Pop",
+   "conciertos": [
+    {
+     "fecha": "24 de Noviembre, 2025",
+     "ciudad": "Querétaro",
+     "lugar": "Auditorio Josefa Ortiz de Domínguez",
+     "canciones": [
+      "Helena Beat",
+      "Coming of Age",
+      "Style",
+      "SHC",
+      "A Beginner's Guide to Destroying the Moon",
+      "Waste",
+      "Miss You",
+      "Pseudologia Fantastica",
+      "Lamb's Wool",
+      "Houdini",
+      "Call It What You Want",
+      "Lost in Space",
+      "Tabloid Super Junkie",
+      "Don't Stop (Color on the Walls)",
+      "Lotus Eater",
+      "Time to Get Closer",
+      "A Diamond to Be Born",
+      "Sit Next to Me",
+      "Pumped Up Kicks"
+     ]
+    },
+    {
+     "fecha": "25 de Noviembre, 2025",
+     "ciudad": "Ciudad de México",
+     "lugar": "Pepsi Center WTC",
+     "canciones": [
+      "Feed Me",
+      "Helena Beat",
+      "Coming of Age",
+      "Style",
+      "SHC",
+      "A Beginner's Guide to Destroying the Moon",
+      "Pseudologia Fantastica",
+      "Tabloid Super Junkie",
+      "Waste",
+      "Lamb's Wool",
+      "Houdini",
+      "Call It What You Want",
+      "Lost in Space",
+      "Don't Stop (Color on the Walls)",
+      "Lotus Eater",
+      "Time to Get Closer",
+      "A Diamond to Be Born",
+      "Pumped Up Kicks",
+      "Sit Next to Me"
+     ]
+    },
+    {
+     "fecha": "27 de Noviembre, 2025",
+     "ciudad": "Monterrey",
+     "lugar": "Escenario GNP Seguros",
+     "canciones": [
+      "Feed Me",
+      "Helena Beat",
+      "Coming of Age",
+      "Style",
+      "SHC",
+      "A Beginner's Guide to Destroying the Moon",
+      "Waste",
+      "Tabloid Super Junkie",
+      "Pseudologia Fantastica",
+      "Lamb's Wool",
+      "Houdini",
+      "Call It What You Want",
+      "Lost in Space",
+      "Don't Stop (Color on the Walls)",
+      "Lotus Eater",
+      "Time to Get Closer",
+      "Miss You",
+      "A Diamond to Be Born",
+      "Sit Next to Me",
+      "Pumped Up Kicks"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Motel",
+   "genero": "Pop Rock",
+   "conciertos": [
+    {
+     "fecha": "11 de Abril, 2026",
+     "ciudad": "Querétaro",
+     "lugar": "Festival City – Lienzo Charro Hermanos Ramírez",
+     "canciones": [
+      "Somos aire",
+      "Olvídame",
+      "Morir aquí",
+      "Siempre tú",
+      "Y te vas",
+      "Y todo para que",
+      "Uno dos tres",
+      "Lejos estamos mejor",
+      "Dime ven"
+     ]
+    },
+    {
+     "fecha": "05 de Abril, 2025",
+     "ciudad": "Monterrey",
+     "lugar": "Tecate Pa'l Norte – Parque Fundidora",
+     "canciones": [
+      "Somos aire",
+      "Olvídame",
+      "Donde te perdí",
+      "Cielos transparentes",
+      "Siempre tú",
+      "Uno dos tres",
+      "Y te vas",
+      "Bailando al amanecer",
+      "Lejos estamos mejor",
+      "Dime ven"
+     ]
+    },
+    {
+     "fecha": "30 de Marzo, 2025",
+     "ciudad": "Lerma",
+     "lugar": "Plaza Juárez",
+     "canciones": [
+      "Esferas",
+      "Entre caminos",
+      "Olvídame",
+      "Donde te perdí",
+      "Dos palabras",
+      "Siempre tú",
+      "Cielos transparentes",
+      "Bailando al amanecer",
+      "Uno dos tres",
+      "Somos aire",
+      "Lejos estamos mejor",
+      "Dime ven"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Chetes",
+   "genero": "Pop Rock",
+   "conciertos": [
+    {
+     "fecha": "24 de Noviembre, 2024",
+     "ciudad": "Querétaro",
+     "lugar": "Sala Arpa",
+     "canciones": [
+      "Arena",
+      "Volverás",
+      "De nada me arrepiento",
+      "16 de febrero",
+      "Poco a poco",
+      "Que me maten",
+      "Por un amor",
+      "El sonido de tu voz",
+      "Cerca de ti",
+      "Abre los ojos",
+      "Estático",
+      "Azul oscuro"
+     ]
+    },
+    {
+     "fecha": "29 de Mayo, 2026",
+     "ciudad": "Mexicali",
+     "lugar": "Foro Dragón",
+     "canciones": [
+      "Poco a poco",
+      "Otra vez",
+      "¿Qué vas a hacer?",
+      "Sobreviví",
+      "Que me maten",
+      "Completamente",
+      "Camino a casa",
+      "Regresa",
+      "16 de febrero",
+      "El sonido de tu voz",
+      "Querer",
+      "Arena"
+     ]
+    },
+    {
+     "fecha": "25 de Septiembre, 2026",
+     "ciudad": "Ciudad de México",
+     "lugar": "Pabellones del Palacio de los Deportes",
+     "canciones": [
+      "Poco a poco",
+      "Otra vez",
+      "Se fue el dolor",
+      "Llegó la luz",
+      "Completamente",
+      "Sobreviví",
+      "¿Qué vas a hacer?",
+      "Camino a casa",
+      "Regresa",
+      "Que me maten",
+      "El sonido de tu voz"
+     ]
+    },
+    {
+     "fecha": "28 de Octubre, 2026",
+     "ciudad": "Monterrey",
+     "lugar": "Café Iguana",
+     "canciones": [
+      "Poco a poco",
+      "Otra vez",
+      "Se fue el dolor",
+      "Llegó la luz",
+      "Sobreviví",
+      "¿Qué vas a hacer?",
+      "Camino a casa",
+      "Regresa",
+      "Que me maten",
+      "El sonido de tu voz",
+      "Una pieza",
+      "Querer",
+      "16 de febrero"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Siddhartha",
+   "genero": "Rock / Pop alternativo",
+   "conciertos": [
+    {
+     "fecha": "13 de Noviembre, 2026",
+     "ciudad": "Saltillo",
+     "lugar": "Parque Las Maravillas",
+     "canciones": [
+      "Paraíso lunar",
+      "Tú y yo y tú",
+      "Tarde",
+      "Buscándote (Cap. 7)",
+      "Nada por hecho",
+      "Escápate conmigo",
+      "80 días",
+      "Día tras día",
+      "Algún día (Cap. 1)",
+      "Por siempre y para siempre",
+      "Extraños",
+      "La verdad"
+     ]
+    },
+    {
+     "fecha": "07 de Noviembre, 2026",
+     "ciudad": "Ciudad Juárez",
+     "lugar": "Lienzo Charro Adolfo López Mateos",
+     "canciones": [
+      "Paraíso lunar",
+      "Tú y yo y tú",
+      "Tarde",
+      "Buscándote (Cap. 7)",
+      "Nada por hecho",
+      "Escápate conmigo",
+      "80 días",
+      "Día tras día",
+      "Algún día (Cap. 1)",
+      "Si tú te vas",
+      "Extraños",
+      "La verdad"
+     ]
+    },
+    {
+     "fecha": "31 de Octubre, 2026",
+     "ciudad": "San Luis Potosí",
+     "lugar": "Teatro de la Ciudad",
+     "canciones": [
+      "Paraíso lunar",
+      "Tú y yo y tú",
+      "Tarde",
+      "Buscándote (Cap. 7)",
+      "Nada por hecho",
+      "Escápate conmigo",
+      "80 días",
+      "Día tras día",
+      "Algún día (Cap. 1)",
+      "Si tú te vas",
+      "Extraños",
+      "La verdad"
+     ]
+    },
+    {
+     "fecha": "24 de Octubre, 2026",
+     "ciudad": "Tijuana",
+     "lugar": "Tecate Península 2026",
+     "canciones": [
+      "Paraíso lunar",
+      "Tú y yo y tú",
+      "Tarde",
+      "Pedacito de mi corazón",
+      "Abrázame",
+      "Diamantes",
+      "Película (Cap. 3)",
+      "Respiro (Cap. 8)",
+      "Quiero enterrar mi corazón",
+      "Ser parte",
+      "Únicos",
+      "00:00"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Rubytates",
+   "genero": "Dream Pop / Indie",
+   "conciertos": [
+    {
+     "fecha": "13 de Septiembre, 2025",
+     "ciudad": "Ciudad de México",
+     "lugar": "Teatro Metropólitan",
+     "canciones": [
+      "Fuera de este mundo",
+      "Destellos",
+      "La Mala Onda",
+      "No soy yo",
+      "Cicatríz",
+      "Vinyles",
+      "Fragilidad",
+      "Zafiro",
+      "Ya no te vuelvo a ver",
+      "En Ningun Lugar",
+      "Japón",
+      "Desde Cero"
+     ]
+    },
+    {
+     "fecha": "10 de Abril, 2025",
+     "ciudad": "Ciudad de México",
+     "lugar": "Auditorio Nacional",
+     "canciones": [
+      "Fuera de este mundo",
+      "Ya no te vuelvo a ver",
+      "Mañana",
+      "Bajo las luces",
+      "Nunca voy a olvidarte"
+     ]
+    },
+    {
+     "fecha": "07 de Septiembre, 2024",
+     "ciudad": "León",
+     "lugar": "Foro Paruno",
+     "canciones": [
+      "Tengo fe",
+      "La ruta natural",
+      "Salida",
+      "Fuera de este mundo",
+      "Mi canción",
+      "Destellos",
+      "Cicatríz",
+      "Memorias",
+      "Ciudades de noche",
+      "Japón",
+      "Ya no te vuelvo a ver",
+      "Dejarte ir"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Morat",
+   "genero": "Pop / Pop rock latino",
+   "conciertos": [
+    {
+     "fecha": "15 de Noviembre, 2026",
+     "ciudad": "Ciudad de México",
+     "lugar": "Palacio de los Deportes",
+     "canciones": [
+      "Labios rotos",
+      "Llamada perdida",
+      "Amor con hielo",
+      "Me toca a mí",
+      "Eclipse solar",
+      "Aprender a quererte",
+      "Tu cárcel",
+      "Cuando nadie ve",
+      "Ya es mañana",
+      "Primeras veces",
+      "No se va",
+      "Antes de los 30"
+     ]
+    },
+    {
+     "fecha": "06 de Noviembre, 2026",
+     "ciudad": "Ciudad de México",
+     "lugar": "Palacio de los Deportes",
+     "canciones": [
+      "Llamada perdida",
+      "Amor con hielo",
+      "Me toca a mí",
+      "Eclipse solar",
+      "Aprender a quererte",
+      "Tu cárcel",
+      "Cuando nadie ve",
+      "Ya es mañana",
+      "Primeras veces",
+      "No se va",
+      "Antes de los 30",
+      "Mi suerte"
+     ]
+    },
+    {
+     "fecha": "31 de Octubre, 2026",
+     "ciudad": "Madrid",
+     "lugar": "Movistar Arena",
+     "canciones": [
+      "Llamada perdida",
+      "Amor con hielo",
+      "Me toca a mí",
+      "Eclipse solar",
+      "No hay más que hablar",
+      "Segundos platos",
+      "Cuando nadie ve",
+      "Ya es mañana",
+      "Primeras veces",
+      "No se va",
+      "Antes de los 30",
+      "Mi suerte"
+     ]
+    }
+   ]
+  },
+  {
+   "nombre": "Gorillaz",
+   "genero": "Alternativo / Hip hop / Electrónica",
+   "conciertos": [
+    {
+     "fecha": "01 de Diciembre, 2026",
+     "ciudad": "Asunción",
+     "lugar": "Jockey Club",
+     "canciones": [
+      "The Mountain",
+      "The Happy Dictator",
+      "Tranz",
+      "DARE",
+      "Last Living Souls",
+      "19-2000",
+      "Rhinestone Eyes",
+      "On Melancholy Hill",
+      "Orange County",
+      "Andromeda",
+      "Garage Palace",
+      "Stylo"
+     ]
+    },
+    {
+     "fecha": "28 de Noviembre, 2026",
+     "ciudad": "Buenos Aires",
+     "lugar": "Club Ciudad de Buenos Aires",
+     "canciones": [
+      "The Mountain",
+      "The Happy Dictator",
+      "Tranz",
+      "Last Living Souls",
+      "Tomorrow Comes Today",
+      "19-2000",
+      "Rhinestone Eyes",
+      "On Melancholy Hill",
+      "Orange County",
+      "Latin Simone (¿Qué Pasa Contigo?)",
+      "Delirium",
+      "Andromeda"
+     ]
+    },
+    {
+     "fecha": "26 de Noviembre, 2026",
+     "ciudad": "Córdoba",
+     "lugar": "Estadio Mario Alberto Kempes",
+     "canciones": [
+      "The Mountain",
+      "The Happy Dictator",
+      "Tranz",
+      "Last Living Souls",
+      "Tomorrow Comes Today",
+      "19-2000",
+      "Rhinestone Eyes",
+      "5/4",
+      "On Melancholy Hill",
+      "Orange County",
+      "Latin Simone (¿Qué Pasa Contigo?)",
+      "November Has Come"
+     ]
+    }
+   ]
+  }
+ ],
+ "actualizado": "2026-12-03",
+ "proximos": [
+  {
+   "nombre": "Nacho Vegas",
+   "tipo": "Concierto",
+   "artistas": [
+    "Nacho Vegas"
+   ],
+   "fecha": "2026-12-03",
+   "ciudad": "Querétaro",
+   "lugar": "Foro Arpa",
+   "genero": "Cantautor / Indie",
+   "boletera": "Arema",
+   "boletos": "https://arema.mx",
+   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "Bruno Mars – The Romantic Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "Bruno Mars"
+   ],
+   "fecha": "2026-12-03",
+   "fechaFin": "2026-12-11",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros",
+   "genero": "Pop / R&B",
+   "notas": "Fechas: 3, 4, 7, 8 y 11 de diciembre.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Bruno%20Mars",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Humbe – Dueño del Cielo Tour Finale",
+   "tipo": "Concierto",
+   "artistas": [
+    "Humbe"
+   ],
+   "fecha": "2026-12-03",
+   "fechaFin": "2026-12-04",
+   "ciudad": "Ciudad de México",
+   "lugar": "Arena CDMX",
+   "genero": "Pop alternativo",
+   "boletera": "Superboletos",
+   "boletos": "https://www.superboletos.com",
+   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
+  },
+  {
+   "nombre": "Caifanes",
+   "tipo": "Concierto",
+   "artistas": [
+    "Caifanes"
+   ],
+   "fecha": "2026-12-05",
+   "fechaFin": "2026-12-06",
+   "ciudad": "Ciudad de México",
+   "lugar": "Palacio de los Deportes",
+   "genero": "Rock en español",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Caifanes",
+   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Simi Fest 2026",
+   "tipo": "Festival",
+   "artistas": [
+    "Snoop Dogg",
+    "Moby",
+    "Justice"
+   ],
+   "fecha": "2026-12-05",
+   "ciudad": "Ciudad de México",
+   "lugar": "Autódromo Hermanos Rodríguez",
+   "genero": "Hip hop / Electrónica",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX",
+   "lat": 19.40611,
+   "lon": -99.0925
+  },
+  {
+   "nombre": "Knotfest México 2026",
+   "tipo": "Festival",
+   "artistas": [
+    "Knotfest"
+   ],
+   "fecha": "2026-12-05",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio Fray Nano",
+   "genero": "Metal"
+  },
+  {
+   "nombre": "Morat – Ya Es Mañana Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "Morat"
+   ],
+   "fecha": "2026-12-06",
+   "ciudad": "Querétaro",
+   "lugar": "Infield del Autódromo de Querétaro",
+   "genero": "Pop / Pop rock latino",
+   "direccion": "Carretera a México km 1.9, Cumbres de Conín, 76243 Querétaro, Qro.",
+   "lat": 20.58639,
+   "lon": -100.32806
+  },
+  {
+   "nombre": "Jesse & Joy",
+   "tipo": "Concierto",
+   "artistas": [
+    "Jesse & Joy"
+   ],
+   "fecha": "2026-12-06",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Pop latino",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Jesse%20%26%20Joy",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
+   "nombre": "Tarja",
+   "tipo": "Concierto",
+   "artistas": [
+    "Tarja"
+   ],
+   "fecha": "2026-12-09",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio BB",
+   "genero": "Metal sinfónico",
+   "direccion": "Tlaxcala 160, Hipódromo, Cuauhtémoc, 06100 CDMX"
+  },
+  {
+   "nombre": "Aterciopelados",
+   "tipo": "Concierto",
+   "artistas": [
+    "Aterciopelados"
+   ],
+   "fecha": "2026-12-10",
+   "ciudad": "Ciudad de México",
+   "lugar": "Teatro Metropólitan",
+   "genero": "Rock alternativo latino",
+   "direccion": "Independencia 90, Centro, Cuauhtémoc, 06050 CDMX"
+  },
+  {
+   "nombre": "Gorillaz – The Mountain Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "Gorillaz"
+   ],
+   "fecha": "2026-12-11",
+   "ciudad": "Ciudad de México",
+   "lugar": "Palacio de los Deportes",
+   "genero": "Alternativo / Hip hop",
+   "notas": "Invitada especial: Luisa Almaguer. Boletos agotados.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Gorillaz",
+   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Los Bukis – La Despedida",
+   "tipo": "Concierto",
+   "artistas": [
+    "Los Bukis"
+   ],
+   "fecha": "2026-12-12",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros",
+   "genero": "Grupero",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Los%20Bukis",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Motel",
+   "tipo": "Concierto",
+   "artistas": [
+    "Motel"
+   ],
+   "fecha": "2026-12-12",
+   "ciudad": "Ciudad de México",
+   "lugar": "Teatro Metropólitan",
+   "genero": "Pop rock",
+   "direccion": "Independencia 90, Centro, Cuauhtémoc, 06050 CDMX"
+  },
+  {
+   "nombre": "Silvana Estrada",
+   "tipo": "Concierto",
+   "artistas": [
+    "Silvana Estrada"
+   ],
+   "fecha": "2026-12-12",
+   "fechaFin": "2026-12-13",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Cantautora / Folk",
+   "notas": "Boletos agotados.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Silvana%20Estrada",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
+   "nombre": "Ricardo Arjona – Lo que el Seco no dijo",
+   "tipo": "Concierto",
+   "artistas": [
+    "Ricardo Arjona"
+   ],
+   "fecha": "2026-12-15",
+   "ciudad": "Querétaro",
+   "lugar": "Estadio Corregidora",
+   "genero": "Pop / Balada",
+   "boletera": "Funticket",
+   "boletos": "https://funticket.mx",
+   "direccion": "Av. de las Torres s/n, Col. Cimatario, 76090 Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "Siddhartha",
+   "tipo": "Concierto",
+   "artistas": [
+    "Siddhartha"
+   ],
+   "fecha": "2026-12-16",
+   "ciudad": "Querétaro",
+   "lugar": "Auditorio Josefa Ortiz de Domínguez",
+   "genero": "Rock / Pop alternativo",
+   "direccion": "Av. Constituyentes s/n esq. Sierra Zimapán, Villas del Sol, Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "Maná",
+   "tipo": "Concierto",
+   "artistas": [
+    "Maná"
+   ],
+   "fecha": "2026-12-16",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros",
+   "genero": "Rock / Pop latino",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Man%C3%A1",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX",
+   "fechaFin": "2026-12-17"
+  },
+  {
+   "nombre": "Camila – Adiós World Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "Camila"
+   ],
+   "fecha": "2026-12-16",
+   "ciudad": "Ciudad de México",
+   "lugar": "Arena CDMX",
+   "genero": "Pop / Balada",
+   "boletera": "Superboletos",
+   "boletos": "https://www.superboletos.com",
+   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
+  },
+  {
+   "nombre": "Banda MS – Somos MS Tour 2026",
+   "tipo": "Concierto",
+   "artistas": [
+    "Banda MS"
+   ],
+   "fecha": "2026-12-18",
+   "fechaFin": "2026-12-19",
+   "ciudad": "Ciudad de México",
+   "lugar": "Arena CDMX",
+   "genero": "Banda",
+   "boletera": "Superboletos",
+   "boletos": "https://www.superboletos.com",
+   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
+  },
+  {
+   "nombre": "División Minúscula",
+   "tipo": "Concierto",
+   "artistas": [
+    "División Minúscula"
+   ],
+   "fecha": "2026-12-18",
+   "ciudad": "Ciudad de México",
+   "lugar": "Palacio de los Deportes",
+   "genero": "Rock alternativo",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Divisi%C3%B3n%20Min%C3%BAscula",
+   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Panteón Rococó",
+   "tipo": "Concierto",
+   "artistas": [
+    "Panteón Rococó"
+   ],
+   "fecha": "2026-12-26",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros",
+   "genero": "Ska",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Pante%C3%B3n%20Rococ%C3%B3",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Hayley Williams",
+   "tipo": "Concierto",
+   "artistas": [
+    "Hayley Williams"
+   ],
+   "fecha": "2027-01-13",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Pop rock",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Hayley%20Williams",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
+   "nombre": "Junior H – Tour Estadios México 2027",
+   "tipo": "Concierto",
+   "artistas": [
+    "Junior H"
+   ],
+   "fecha": "2027-01-15",
+   "ciudad": "Querétaro",
+   "lugar": "Estadio Finsus Conspiradores",
+   "genero": "Corridos tumbados",
+   "notas": "El estadio está en Huimilpan."
+  },
+  {
+   "nombre": "Apocalyptica",
+   "tipo": "Concierto",
+   "artistas": [
+    "Apocalyptica"
+   ],
+   "fecha": "2027-01-16",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Metal sinfónico",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Apocalyptica",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
+   "nombre": "Fangoria",
+   "tipo": "Concierto",
+   "artistas": [
+    "Fangoria"
+   ],
+   "fecha": "2027-01-21",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Synth pop",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
+   "nombre": "Avatar",
+   "tipo": "Concierto",
+   "artistas": [
+    "Avatar"
+   ],
+   "fecha": "2027-01-26",
+   "ciudad": "Querétaro",
+   "lugar": "Foro Arpa",
+   "genero": "Metal",
+   "boletera": "Arema",
+   "boletos": "https://arema.mx",
+   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "Fuerza Regida – This Is Our Dream",
+   "tipo": "Concierto",
+   "artistas": [
+    "Fuerza Regida"
+   ],
+   "fecha": "2027-01-28",
+   "fechaFin": "2027-02-07",
+   "ciudad": "Ciudad de México",
+   "lugar": "Palacio de los Deportes",
+   "genero": "Regional mexicano",
+   "notas": "10 fechas entre el 28 de enero y el 7 de febrero.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Fuerza%20Regida",
+   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Junior H – La Letra Muda Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "Junior H"
+   ],
+   "fecha": "2027-01-30",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio Ciudad de los Deportes",
+   "genero": "Regional mexicano / Corridos",
+   "boletera": "Funticket",
+   "boletos": "https://funticket.mx",
+   "direccion": "Indiana 255, Ciudad de los Deportes, Benito Juárez, 03710 CDMX"
+  },
+  {
+   "nombre": "sombr – You Are the Reason Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "sombr"
+   ],
+   "fecha": "2027-01-30",
+   "ciudad": "Ciudad de México",
+   "lugar": "Pepsi Center WTC",
+   "genero": "Indie pop",
+   "direccion": "Dakota 95, Nápoles, Benito Juárez, 03810 CDMX"
+  },
+  {
+   "nombre": "The Warning",
+   "tipo": "Concierto",
+   "artistas": [
+    "The Warning"
+   ],
+   "fecha": "2027-02-05",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros",
+   "genero": "Rock",
+   "notas": "Con The Linda Lindas.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=The%20Warning",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Carlos Sadness",
+   "tipo": "Concierto",
+   "artistas": [
+    "Carlos Sadness"
+   ],
+   "fecha": "2027-02-05",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Indie pop",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
+   "nombre": "EDC México 2027",
+   "tipo": "Festival",
+   "artistas": [
+    "Martin Garrix",
+    "Fatboy Slim",
+    "Tiësto",
+    "3BallMTY"
+   ],
+   "fecha": "2027-02-19",
+   "ciudad": "Ciudad de México",
+   "lugar": "Autódromo Hermanos Rodríguez",
+   "genero": "Electrónica",
+   "fechaFin": "2027-02-21",
+   "notas": "Cartel parcial: estos son algunos de los artistas anunciados.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=EDC%20Mexico",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX",
+   "lat": 19.40611,
+   "lon": -99.0925
+  },
+  {
+   "nombre": "Midnight Generation",
+   "tipo": "Concierto",
+   "artistas": [
+    "Midnight Generation"
+   ],
+   "fecha": "2027-02-19",
+   "ciudad": "Querétaro",
+   "lugar": "Foro Arpa",
+   "genero": "Synthwave",
+   "boletera": "Arema",
+   "boletos": "https://arema.mx",
+   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "U2 – The Greatest Show On Earth Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "U2"
+   ],
+   "fecha": "2027-02-23",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros",
+   "genero": "Rock",
+   "notas": "También 26 y 28 de febrero y 2 de marzo. Invitado especial: Beck.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=U2",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Motionless in White",
+   "tipo": "Concierto",
+   "artistas": [
+    "Motionless in White"
+   ],
+   "fecha": "2027-02-26",
+   "ciudad": "Ciudad de México",
+   "lugar": "Velódromo Olímpico",
+   "genero": "Metalcore",
+   "boletera": "Funticket",
+   "boletos": "https://funticket.mx"
+  },
+  {
+   "nombre": "Ana Gabriel",
+   "tipo": "Concierto",
+   "artistas": [
+    "Ana Gabriel"
+   ],
+   "fecha": "2027-02-27",
+   "ciudad": "Querétaro",
+   "lugar": "Hípico de Juriquilla",
+   "genero": "Balada / Ranchera"
+  },
+  {
+   "nombre": "NSQK",
+   "tipo": "Concierto",
+   "artistas": [
+    "NSQK"
+   ],
+   "fecha": "2027-02-27",
+   "ciudad": "Querétaro",
+   "lugar": "Auditorio Josefa Ortiz de Domínguez",
+   "genero": "Pop rock",
+   "direccion": "Av. Constituyentes s/n esq. Sierra Zimapán, Villas del Sol, Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "Tame Impala",
+   "tipo": "Concierto",
+   "artistas": [
+    "Tame Impala"
+   ],
+   "fecha": "2027-02-28",
+   "ciudad": "Ciudad de México",
+   "lugar": "Palacio de los Deportes",
+   "genero": "Psicodelia / Indie",
+   "fechaFin": "2027-03-01",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Tame%20Impala",
+   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Interpol + Queens of the Stone Age",
+   "tipo": "Concierto",
+   "artistas": [
+    "Interpol",
+    "Queens of the Stone Age"
+   ],
+   "fecha": "2027-03-06",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio Ciudad de los Deportes",
+   "genero": "Rock alternativo",
+   "boletera": "Superboletos",
+   "boletos": "https://www.superboletos.com",
+   "direccion": "Indiana 255, Ciudad de los Deportes, Benito Juárez, 03710 CDMX"
+  },
+  {
+   "nombre": "Bad Religion",
+   "tipo": "Concierto",
+   "artistas": [
+    "Bad Religion"
+   ],
+   "fecha": "2027-03-11",
+   "ciudad": "Ciudad de México",
+   "lugar": "Pabellón Oeste, Palacio de los Deportes",
+   "genero": "Punk",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Bad%20Religion",
+   "direccion": "Palacio de los Deportes, Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Vive Latino 2027",
+   "tipo": "Festival",
+   "artistas": [],
+   "fecha": "2027-03-13",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros (por confirmar)",
+   "genero": "Multigénero: rock, pop, urbano, regional",
+   "fechaFin": "2027-03-14",
+   "notas": "Cartel por anunciar.",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Vive%20Latino",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Hombres G – Los Mejores Años de Nuestra Vida",
+   "tipo": "Concierto",
+   "artistas": [
+    "Hombres G"
+   ],
+   "fecha": "2027-03-18",
+   "ciudad": "Querétaro",
+   "lugar": "Autódromo de Querétaro",
+   "genero": "Pop rock",
+   "direccion": "Carretera a México km 1.9, Cumbres de Conín, 76243 Querétaro, Qro.",
+   "lat": 20.58639,
+   "lon": -100.32806
+  },
+  {
+   "nombre": "Kanye West",
+   "tipo": "Concierto",
+   "artistas": [
+    "Kanye West"
+   ],
+   "fecha": "2027-03-19",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio Banorte",
+   "genero": "Hip hop",
+   "boletera": "eticket",
+   "boletos": "https://www.eticket.mx",
+   "direccion": "Calz. de Tlalpan 3465, Santa Úrsula Coapa, Coyoacán, 04650 CDMX"
+  },
+  {
+   "nombre": "Jungle",
+   "tipo": "Concierto",
+   "artistas": [
+    "Jungle"
+   ],
+   "fecha": "2027-03-19",
+   "ciudad": "Ciudad de México",
+   "lugar": "Palacio de los Deportes",
+   "genero": "Soul / Electrónica",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Jungle",
+   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Lione Rhapsody",
+   "tipo": "Concierto",
+   "artistas": [
+    "Lione Rhapsody"
+   ],
+   "fecha": "2027-03-19",
+   "ciudad": "Querétaro",
+   "lugar": "Foro Arpa",
+   "genero": "Metal sinfónico",
+   "boletera": "Arema",
+   "boletos": "https://arema.mx",
+   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "Fontaines D.C.",
+   "tipo": "Concierto",
+   "artistas": [
+    "Fontaines D.C."
+   ],
+   "fecha": "2027-03-24",
+   "ciudad": "Ciudad de México",
+   "lugar": "Pepsi Center WTC",
+   "genero": "Post-punk",
+   "fechaFin": "2027-03-25",
+   "direccion": "Dakota 95, Nápoles, Benito Juárez, 03810 CDMX"
+  },
+  {
+   "nombre": "Conociendo Rusia presenta… Mateo",
+   "tipo": "Concierto",
+   "artistas": [
+    "Conociendo Rusia"
+   ],
+   "fecha": "2027-03-25",
+   "ciudad": "Querétaro",
+   "lugar": "Foro Arpa",
+   "genero": "Pop rock / Cantautor",
+   "notas": "Formato solista.",
+   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "Conociendo Rusia presenta… Mateo",
+   "tipo": "Concierto",
+   "artistas": [
+    "Conociendo Rusia"
+   ],
+   "fecha": "2027-03-27",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio BB",
+   "genero": "Pop rock / Cantautor",
+   "notas": "Formato solista.",
+   "direccion": "Tlaxcala 160, Hipódromo, Cuauhtémoc, 06100 CDMX"
+  },
+  {
+   "nombre": "Metric + Stars + Broken Social Scene",
+   "tipo": "Concierto",
+   "artistas": [
+    "Metric",
+    "Stars",
+    "Broken Social Scene"
+   ],
+   "fecha": "2027-04-17",
+   "ciudad": "Ciudad de México",
+   "lugar": "Pepsi Center WTC",
+   "genero": "Indie rock",
+   "direccion": "Dakota 95, Nápoles, Benito Juárez, 03810 CDMX"
+  },
+  {
+   "nombre": "Till Lindemann",
+   "tipo": "Concierto",
+   "artistas": [
+    "Till Lindemann"
+   ],
+   "fecha": "2027-04-30",
+   "ciudad": "Ciudad de México",
+   "lugar": "Pepsi Center WTC",
+   "genero": "Metal industrial",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Till%20Lindemann",
+   "direccion": "Dakota 95, Nápoles, Benito Juárez, 03810 CDMX"
+  },
+  {
+   "nombre": "Kygo",
+   "tipo": "Concierto",
+   "artistas": [
+    "Kygo"
+   ],
+   "fecha": "2027-05-01",
+   "ciudad": "Ciudad de México",
+   "lugar": "Estadio GNP Seguros",
+   "genero": "Electrónica",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Kygo",
+   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Niall Horan",
+   "tipo": "Concierto",
+   "artistas": [
+    "Niall Horan"
+   ],
+   "fecha": "2027-05-07",
+   "ciudad": "Ciudad de México",
+   "lugar": "Palacio de los Deportes",
+   "genero": "Pop",
+   "fechaFin": "2027-05-08",
+   "boletera": "Ticketmaster",
+   "boletos": "https://www.ticketmaster.com.mx/search?q=Niall%20Horan",
+   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
+  },
+  {
+   "nombre": "Nickelback",
+   "tipo": "Concierto",
+   "artistas": [
+    "Nickelback"
+   ],
+   "fecha": "2027-05-07",
+   "ciudad": "Ciudad de México",
+   "lugar": "Arena CDMX",
+   "genero": "Rock",
+   "notas": "Abre Don Broco.",
+   "boletera": "Superboletos",
+   "boletos": "https://www.superboletos.com",
+   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
+  },
+  {
+   "nombre": "Soen",
+   "tipo": "Concierto",
+   "artistas": [
+    "Soen"
+   ],
+   "fecha": "2027-05-11",
+   "ciudad": "Querétaro",
+   "lugar": "Foro Arpa",
+   "genero": "Metal progresivo",
+   "boletera": "Arema",
+   "boletos": "https://arema.mx",
+   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
+  },
+  {
+   "nombre": "José Madero – Querido José Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "José Madero"
+   ],
+   "fecha": "2027-05-21",
+   "ciudad": "Ciudad de México",
+   "lugar": "Arena CDMX",
+   "genero": "Pop rock",
+   "fechaFin": "2027-05-22",
+   "notas": "Cada noche tendrá un setlist diferente.",
+   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
+  },
+  {
+   "nombre": "Rubytates",
+   "tipo": "Concierto",
+   "artistas": [
+    "Rubytates"
+   ],
+   "fecha": "2027-06-19",
+   "ciudad": "Ciudad de México",
+   "lugar": "Teatro Metropólitan",
+   "genero": "Dream pop / Indie",
+   "direccion": "Independencia 90, Centro, Cuauhtémoc, 06050 CDMX"
+  },
+  {
+   "nombre": "Cazzu – Adiós Latinaje",
+   "tipo": "Concierto",
+   "artistas": [
+    "Cazzu"
+   ],
+   "fecha": "2027-09-07",
+   "ciudad": "Ciudad de México",
+   "lugar": "Auditorio Nacional",
+   "genero": "Trap / Urbano",
+   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
+  },
+  {
+   "nombre": "Ozzfest México 2027",
+   "tipo": "Festival",
+   "artistas": [],
+   "fecha": "2027-09-18",
+   "ciudad": "Ciudad de México",
+   "lugar": "Por confirmar",
+   "genero": "Metal",
+   "notas": "Primera edición en México. Cartel por anunciar."
+  },
+  {
+   "nombre": "José Madero – Querido José Tour",
+   "tipo": "Concierto",
+   "artistas": [
+    "José Madero"
+   ],
+   "fecha": "2027-10-30",
+   "ciudad": "Querétaro",
+   "lugar": "Auditorio Josefa Ortiz de Domínguez",
+   "genero": "Pop rock",
+   "direccion": "Av. Constituyentes s/n esq. Sierra Zimapán, Villas del Sol, Santiago de Querétaro, Qro."
+  }
+ ]
+}{
   "artistas": [
     {
       "nombre": "Foster The People",
