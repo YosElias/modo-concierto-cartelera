@@ -490,7 +490,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-03",
+ "actualizado": "2026-12-04",
  "proximos": [
   {
    "nombre": "Bruno Mars – The Romantic Tour",
@@ -522,20 +522,6 @@
    "boletera": "Superboletos",
    "boletos": "https://www.superboletos.com",
    "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
-  },
-  {
-   "nombre": "Nacho Vegas",
-   "tipo": "Concierto",
-   "artistas": [
-    "Nacho Vegas"
-   ],
-   "fecha": "2026-12-03",
-   "ciudad": "Querétaro",
-   "lugar": "Foro Arpa",
-   "genero": "Cantautor / Indie",
-   "boletera": "Arema",
-   "boletos": "https://arema.mx",
-   "direccion": "Prol. Bernardo Quintana 173, Loma Dorada, 76060 Santiago de Querétaro, Qro."
   },
   {
    "nombre": "Caifanes",
