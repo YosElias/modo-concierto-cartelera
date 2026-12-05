@@ -490,7 +490,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-04",
+ "actualizado": "2026-12-05",
  "proximos": [
   {
    "nombre": "Bruno Mars – The Romantic Tour",
@@ -507,21 +507,6 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=Bruno%20Mars",
    "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Humbe – Dueño del Cielo Tour Finale",
-   "tipo": "Concierto",
-   "artistas": [
-    "Humbe"
-   ],
-   "fecha": "2026-12-03",
-   "fechaFin": "2026-12-04",
-   "ciudad": "Ciudad de México",
-   "lugar": "Arena CDMX",
-   "genero": "Pop alternativo",
-   "boletera": "Superboletos",
-   "boletos": "https://www.superboletos.com",
-   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
   },
   {
    "nombre": "Caifanes",
