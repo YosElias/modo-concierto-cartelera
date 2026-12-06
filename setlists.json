@@ -490,7 +490,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-05",
+ "actualizado": "2026-12-06",
  "proximos": [
   {
    "nombre": "Bruno Mars – The Romantic Tour",
@@ -522,33 +522,6 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=Caifanes",
    "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Knotfest México 2026",
-   "tipo": "Festival",
-   "artistas": [
-    "Knotfest"
-   ],
-   "fecha": "2026-12-05",
-   "ciudad": "Ciudad de México",
-   "lugar": "Estadio Fray Nano",
-   "genero": "Metal"
-  },
-  {
-   "nombre": "Simi Fest 2026",
-   "tipo": "Festival",
-   "artistas": [
-    "Snoop Dogg",
-    "Moby",
-    "Justice"
-   ],
-   "fecha": "2026-12-05",
-   "ciudad": "Ciudad de México",
-   "lugar": "Autódromo Hermanos Rodríguez",
-   "genero": "Hip hop / Electrónica",
-   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX",
-   "lat": 19.40611,
-   "lon": -99.0925
   },
   {
    "nombre": "Jesse & Joy",
