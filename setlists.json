@@ -490,7 +490,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-06",
+ "actualizado": "2026-12-07",
  "proximos": [
   {
    "nombre": "Bruno Mars – The Romantic Tour",
@@ -507,49 +507,6 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=Bruno%20Mars",
    "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Caifanes",
-   "tipo": "Concierto",
-   "artistas": [
-    "Caifanes"
-   ],
-   "fecha": "2026-12-05",
-   "fechaFin": "2026-12-06",
-   "ciudad": "Ciudad de México",
-   "lugar": "Palacio de los Deportes",
-   "genero": "Rock en español",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Caifanes",
-   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Jesse & Joy",
-   "tipo": "Concierto",
-   "artistas": [
-    "Jesse & Joy"
-   ],
-   "fecha": "2026-12-06",
-   "ciudad": "Ciudad de México",
-   "lugar": "Auditorio Nacional",
-   "genero": "Pop latino",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Jesse%20%26%20Joy",
-   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
-  },
-  {
-   "nombre": "Morat – Ya Es Mañana Tour",
-   "tipo": "Concierto",
-   "artistas": [
-    "Morat"
-   ],
-   "fecha": "2026-12-06",
-   "ciudad": "Querétaro",
-   "lugar": "Infield del Autódromo de Querétaro",
-   "genero": "Pop / Pop rock latino",
-   "direccion": "Carretera a México km 1.9, Cumbres de Conín, 76243 Querétaro, Qro.",
-   "lat": 20.58639,
-   "lon": -100.32806
   },
   {
    "nombre": "Tarja",
