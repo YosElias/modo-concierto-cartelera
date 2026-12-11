@@ -490,7 +490,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-07",
+ "actualizado": "2026-12-10",
  "proximos": [
   {
    "nombre": "Bruno Mars – The Romantic Tour",
@@ -507,18 +507,6 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=Bruno%20Mars",
    "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Tarja",
-   "tipo": "Concierto",
-   "artistas": [
-    "Tarja"
-   ],
-   "fecha": "2026-12-09",
-   "ciudad": "Ciudad de México",
-   "lugar": "Auditorio BB",
-   "genero": "Metal sinfónico",
-   "direccion": "Tlaxcala 160, Hipódromo, Cuauhtémoc, 06100 CDMX"
   },
   {
    "nombre": "Aterciopelados",
