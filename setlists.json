@@ -490,7 +490,7 @@
    ]
   }
  ],
- "actualizado": "2026-12-10",
+ "actualizado": "2026-12-11",
  "proximos": [
   {
    "nombre": "Bruno Mars – The Romantic Tour",
@@ -507,18 +507,6 @@
    "boletera": "Ticketmaster",
    "boletos": "https://www.ticketmaster.com.mx/search?q=Bruno%20Mars",
    "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Aterciopelados",
-   "tipo": "Concierto",
-   "artistas": [
-    "Aterciopelados"
-   ],
-   "fecha": "2026-12-10",
-   "ciudad": "Ciudad de México",
-   "lugar": "Teatro Metropólitan",
-   "genero": "Rock alternativo latino",
-   "direccion": "Independencia 90, Centro, Cuauhtémoc, 06050 CDMX"
   },
   {
    "nombre": "Gorillaz – The Mountain Tour",
