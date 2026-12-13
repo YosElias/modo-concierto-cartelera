@@ -490,39 +490,8 @@
    ]
   }
  ],
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-12",
  "proximos": [
-  {
-   "nombre": "Bruno Mars – The Romantic Tour",
-   "tipo": "Concierto",
-   "artistas": [
-    "Bruno Mars"
-   ],
-   "fecha": "2026-12-03",
-   "fechaFin": "2026-12-11",
-   "ciudad": "Ciudad de México",
-   "lugar": "Estadio GNP Seguros",
-   "genero": "Pop / R&B",
-   "notas": "Fechas: 3, 4, 7, 8 y 11 de diciembre.",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Bruno%20Mars",
-   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Gorillaz – The Mountain Tour",
-   "tipo": "Concierto",
-   "artistas": [
-    "Gorillaz"
-   ],
-   "fecha": "2026-12-11",
-   "ciudad": "Ciudad de México",
-   "lugar": "Palacio de los Deportes",
-   "genero": "Alternativo / Hip hop",
-   "notas": "Invitada especial: Luisa Almaguer. Boletos agotados.",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Gorillaz",
-   "direccion": "Añil 667, Granjas México, Iztacalco, 08400 CDMX"
-  },
   {
    "nombre": "Los Bukis – La Despedida",
    "tipo": "Concierto",
