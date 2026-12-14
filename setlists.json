@@ -490,34 +490,8 @@
    ]
   }
  ],
- "actualizado": "2026-12-12",
+ "actualizado": "2026-12-13",
  "proximos": [
-  {
-   "nombre": "Los Bukis – La Despedida",
-   "tipo": "Concierto",
-   "artistas": [
-    "Los Bukis"
-   ],
-   "fecha": "2026-12-12",
-   "ciudad": "Ciudad de México",
-   "lugar": "Estadio GNP Seguros",
-   "genero": "Grupero",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Los%20Bukis",
-   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX"
-  },
-  {
-   "nombre": "Motel",
-   "tipo": "Concierto",
-   "artistas": [
-    "Motel"
-   ],
-   "fecha": "2026-12-12",
-   "ciudad": "Ciudad de México",
-   "lugar": "Teatro Metropólitan",
-   "genero": "Pop rock",
-   "direccion": "Independencia 90, Centro, Cuauhtémoc, 06050 CDMX"
-  },
   {
    "nombre": "Silvana Estrada",
    "tipo": "Concierto",
