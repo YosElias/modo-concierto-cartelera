@@ -490,24 +490,8 @@
    ]
   }
  ],
- "actualizado": "2026-12-13",
+ "actualizado": "2026-12-15",
  "proximos": [
-  {
-   "nombre": "Silvana Estrada",
-   "tipo": "Concierto",
-   "artistas": [
-    "Silvana Estrada"
-   ],
-   "fecha": "2026-12-12",
-   "fechaFin": "2026-12-13",
-   "ciudad": "Ciudad de México",
-   "lugar": "Auditorio Nacional",
-   "genero": "Cantautora / Folk",
-   "notas": "Boletos agotados.",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Silvana%20Estrada",
-   "direccion": "Paseo de la Reforma 50, Polanco, Miguel Hidalgo, 11560 CDMX"
-  },
   {
    "nombre": "Ricardo Arjona – Lo que el Seco no dijo",
    "tipo": "Concierto",
