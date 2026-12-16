@@ -490,22 +490,8 @@
    ]
   }
  ],
- "actualizado": "2026-12-15",
+ "actualizado": "2026-12-16",
  "proximos": [
-  {
-   "nombre": "Ricardo Arjona – Lo que el Seco no dijo",
-   "tipo": "Concierto",
-   "artistas": [
-    "Ricardo Arjona"
-   ],
-   "fecha": "2026-12-15",
-   "ciudad": "Querétaro",
-   "lugar": "Estadio Corregidora",
-   "genero": "Pop / Balada",
-   "boletera": "Funticket",
-   "boletos": "https://funticket.mx",
-   "direccion": "Av. de las Torres s/n, Col. Cimatario, 76090 Santiago de Querétaro, Qro."
-  },
   {
    "nombre": "Camila – Adiós World Tour",
    "tipo": "Concierto",
