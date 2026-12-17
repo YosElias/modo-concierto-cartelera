@@ -490,22 +490,8 @@
    ]
   }
  ],
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-17",
  "proximos": [
-  {
-   "nombre": "Camila – Adiós World Tour",
-   "tipo": "Concierto",
-   "artistas": [
-    "Camila"
-   ],
-   "fecha": "2026-12-16",
-   "ciudad": "Ciudad de México",
-   "lugar": "Arena CDMX",
-   "genero": "Pop / Balada",
-   "boletera": "Superboletos",
-   "boletos": "https://www.superboletos.com",
-   "direccion": "Av. de las Granjas 800, Santa Bárbara, Azcapotzalco, 02230 CDMX"
-  },
   {
    "nombre": "Maná",
    "tipo": "Concierto",
@@ -520,18 +506,6 @@
    "boletos": "https://www.ticketmaster.com.mx/search?q=Man%C3%A1",
    "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX",
    "fechaFin": "2026-12-17"
-  },
-  {
-   "nombre": "Siddhartha",
-   "tipo": "Concierto",
-   "artistas": [
-    "Siddhartha"
-   ],
-   "fecha": "2026-12-16",
-   "ciudad": "Querétaro",
-   "lugar": "Auditorio Josefa Ortiz de Domínguez",
-   "genero": "Rock / Pop alternativo",
-   "direccion": "Av. Constituyentes s/n esq. Sierra Zimapán, Villas del Sol, Santiago de Querétaro, Qro."
   },
   {
    "nombre": "Banda MS – Somos MS Tour 2026",
