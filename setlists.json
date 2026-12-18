@@ -490,23 +490,8 @@
    ]
   }
  ],
- "actualizado": "2026-12-17",
+ "actualizado": "2026-12-18",
  "proximos": [
-  {
-   "nombre": "Maná",
-   "tipo": "Concierto",
-   "artistas": [
-    "Maná"
-   ],
-   "fecha": "2026-12-16",
-   "ciudad": "Ciudad de México",
-   "lugar": "Estadio GNP Seguros",
-   "genero": "Rock / Pop latino",
-   "boletera": "Ticketmaster",
-   "boletos": "https://www.ticketmaster.com.mx/search?q=Man%C3%A1",
-   "direccion": "Viaducto Río de la Piedad s/n, Granjas México, Iztacalco, 08400 CDMX",
-   "fechaFin": "2026-12-17"
-  },
   {
    "nombre": "Banda MS – Somos MS Tour 2026",
    "tipo": "Concierto",
